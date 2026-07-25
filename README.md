@@ -1,7 +1,7 @@
 # 👋 Bonjour, je suis Banteri Alvi Bampoque
 
 🎓 **Étudiant en Licence 3 Informatique à l'ESMT Dakar**  
-💻 **Développeur Full Stack & Mobile**
+💻 **Spécialiste Développement d'Application Réparties & Full Stack (Node.js, Django, Flutter)**
 
 ---
 
@@ -40,7 +40,7 @@
 - 📌 **Application de gestion collaborative (ERNAM)** — Application web développée avec Django pour la gestion des tâches et le suivi des performances.
 - 📌 **API REST Express.js & MongoDB** — Backend complet avec gestion des utilisateurs et authentification.
 - 📌 **Application Mobile Flutter** — Application multiplateforme moderne.
-- 📌 **Portfolio Web** — Vitrine personnelle développée avec HTML, CSS et JavaScript.
+- 📌 **ISTN site web de instut Supériur des Techologies du Numérique.
 
 ---
 
